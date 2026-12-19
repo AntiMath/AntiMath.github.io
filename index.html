@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AntiMath: math needs more primitives</title>
+<meta name="description" content="Early research into an accelerated, autonomous system for algorithmic advancement.">
+<meta property="og:title" content="AntiMath: math needs more primitives">
+<meta property="og:description" content="Early research into an accelerated, autonomous system for algorithmic advancement.">
+<meta property="og:image" content="Media/Cover_V2.webp">
+<link rel="icon" href="Media/Origin_BG_V3.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Noto+Sans+Runic&family=STIX+Two+Text:ital@0;1&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top" aria-label="AntiMath, top of page"><img src="Media/Origin_V3.png" alt="" width="32" height="28"></a>
+  <nav aria-label="Sections"><a href="#problem">Problem</a><a href="#runes">Runes</a><a href="#future">Future</a><a href="#story">Story</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img src="Media/Cover_V2.webp" width="1919" height="1079" alt="Anti.Math, Accelerating Algorithmic Advancement. Four glowing red glass triangles.">
+  <h1>Math needs more primitives.</h1>
+</section>
+
+<section class="wrap status" aria-label="Project status">
+  <p><strong>This is very early.</strong> I have no working prototype yet. I am studying the first Runes right now.</p>
+</section>
+
+<section id="problem" class="wrap">
+  <h2>Some problems need almost no compute</h2>
+  <div class="scrub"><div class="pin compute">
+    <div class="steps"><button type="button">Ask a giant model</button><button type="button">Just double it</button></div>
+    <div class="cost"><p class="ask math">2, 4, 8, 16, <i id="next">?</i></p><p class="ops"><b id="ops">0</b> <span id="ops-unit">operations</span></p></div>
+    <canvas id="dots" role="img" aria-label="About twenty thousand dots, one per operation. A giant model lights all of them, many times over. Doubling lights one."></canvas>
+    <div class="foot"><p id="dots-cap"></p><p class="hint" aria-hidden="true">Keep scrolling</p></div>
+  </div></div>
+</section>
+
+<section class="wrap tools">
+  <svg id="tools" viewBox="320 316 1286 1122" role="img" aria-label="Three triangles named numbers, operations and equations, with an empty place in the middle. A red triangle named noticing fills it, and together they form the AntiMath logo.">
+    <g stroke-linejoin="round" stroke-width="150">
+      <path class="gap" d="M790 859H1142A75 75 0 0 1 1207 971L1031 1276A75 75 0 0 1 901 1276L725 971A75 75 0 0 1 790 859Z"/>
+      <path class="fill" d="M790 934H1142L966 1239Z"/>
+      <path d="M966 411 790 717H1142Z" fill="#fff" stroke="#fff"/>
+      <path d="M591 1037 415 1343H767Z" fill="#fff" stroke="#fff"/><path d="M591 1037 415 1343H767Z" fill="#000" stroke="#000" stroke-width="88"/>
+      <path d="M1334 1037 1158 1343H1510Z" fill="#fff" stroke="#fff"/>
+    </g>
+    <g text-anchor="middle" font-size="50" font-weight="600">
+      <text x="966" y="728" fill="#000">Numbers</text><text x="591" y="1354" fill="#fff">Operations</text><text x="1334" y="1354" fill="#000">Equations</text><text class="name" x="966" y="965">Noticing</text>
+    </g>
+  </svg>
+  <div>
+    <h2>Math has no tool for noticing</h2>
+    <p>You work through a problem, and suddenly you see a pattern. Nothing on the page saw it. You did.</p>
+    <p>I want to build that missing piece. I call it a <strong>Rune</strong>.</p>
+  </div>
+</section>
+
+<section id="runes" class="wrap">
+  <h2>Scratch work that notices</h2>
+  <p class="lead">The same problem twice: first the usual way, then with a sequence Rune on the page.</p>
+  <div class="scrub long"><div class="pin demo">
+    <div class="steps"><button type="button">Without a Rune</button><button type="button">With a Rune</button></div>
+    <div class="bar"><div class="pick math" id="probs" role="group" aria-label="Problem"></div><p class="flag">Concept, scripted. No Rune is running here.</p></div>
+    <div class="pad">
+      <p class="math given" id="given"></p>
+      <ol class="math" id="lines"></ol>
+      <p class="math answer" id="answer"></p>
+      <div class="view"><svg id="shape" viewBox="0 0 320 320" aria-hidden="true"></svg><svg class="glyph" viewBox="0 0 100 140" aria-hidden="true"><path pathLength="1" d="M28 128V12L74 43 28 73 78 128"/></svg></div>
+    </div>
+    <div class="bar end"><p id="says"></p><p class="hint" aria-hidden="true">Keep scrolling</p></div>
+  </div></div>
+  <p class="note">One matching line is not a proof. Checking a guess properly is part of the research.</p>
+</section>
+
+<section id="system" class="wrap">
+  <h2>Not another AI model</h2>
+  <p class="lead">AntiMath is meant to be an accelerated, autonomous system for algorithmic advancement, designed around the GPU.</p>
+  <table>
+    <thead><tr><th scope="col">A large AI model</th><th scope="col">AntiMath, as I imagine it</th></tr></thead>
+    <tbody>
+      <tr><td>Waits for a question</td><td>Keeps searching by itself</td></tr>
+      <tr><td>One network for every job</td><td>Many tiny units, one job each</td></tr>
+      <tr><td>Each attempt is expensive</td><td>Attempts cost almost nothing</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="future" class="wrap">
+  <h2>If the thesis holds</h2>
+  <p class="lead">Every field built on math and algorithms could move faster. This is where I hope it leads. None of it exists yet.</p>
+  <ul class="fields">
+    <li><canvas data-field="ai" role="img" aria-label="A dense network fades until a few links remain."></canvas><h3>AI</h3><p>Models small enough to run anywhere, for a tiny part of the energy.</p></li>
+    <li><canvas data-field="rendering" role="img" aria-label="A noisy picture of a sphere becomes clean."></canvas><h3>Rendering</h3><p>Film-quality light in real time, with far fewer rays.</p></li>
+    <li><canvas data-field="physics" role="img" aria-label="Particles swirl around moving vortices."></canvas><h3>Physics</h3><p>Fluids, plasma and quantum systems, simulated fast enough to explore.</p></li>
+    <li><canvas data-field="engineering" role="img" aria-label="A solid lattice turns into a light bridge."></canvas><h3>Engineering</h3><p>Structures and machines searched for, instead of drawn by hand.</p></li>
+    <li><canvas data-field="biotech" role="img" aria-label="A turning double helix with one pair singled out."></canvas><h3>Biotech</h3><p>Proteins and drugs narrowed down before the first lab test.</p></li>
+    <li><canvas data-field="cs" role="img" aria-label="Bars sort themselves in three passes."></canvas><h3>Computer science</h3><p>New algorithms, found by machines that keep looking.</p></li>
+  </ul>
+</section>
+
+<section id="story" class="wrap">
+  <h2>How I got here</h2>
+  <ol class="story">
+    <li><h3>Late 2025</h3><p>I saw a direction that could lead to science-fiction technology: push AI and computing efficiency to a level that sounds impossible. Enough to turn the whole Earth into an intelligent, automated planet. It is very far away, and it matters.</p></li>
+    <li><h3>2026</h3><p>I was building Abytek, an XR cloud computer. The timing was wrong. I realized I had to swap the order: AntiMath first, Abytek later.</p></li>
+    <li><h3>September</h3><p>The founding idea came to me: go against convention and rebuild the foundation of math.</p></li>
+    <li><h3>Mid-November</h3><p>I stopped Abytek. AntiMath was born right then.</p></li>
+    <li><h3>Looking back</h3><p>I studied the history of math and the way people think.</p></li>
+    <li><h3>Learning AI</h3><p>I started learning how to train AI models from scratch.</p></li>
+    <li class="rune"><div class="spell"><canvas aria-hidden="true"></canvas><svg class="glyph" viewBox="0 0 100 140" aria-hidden="true"><path pathLength="1" d="M28 128V12L74 43 28 73 78 128"/></svg></div><div><h3>The Rune</h3><p>The exact concept of the Rune became clear.</p></div></li>
+    <li class="now"><h3>Now</h3><p>My research has concrete steps, and I am working through them.</p></li>
+  </ol>
+</section>
+</main>
+
+<footer class="wrap">
+  <h2>Let’s talk</h2>
+  <a class="mail" href="mailto:ncoderft3t@outlook.com">ncoderft3t@outlook.com</a>
+  <div class="who">
+    <div><h3>Hung Nguyen</h3><p>Founder of AntiMath<br>Also known as NCoder</p></div>
+    <div><h3>I come from</h3><p>Game engine architecture<br>Real-time rendering<br>GPU programming</p></div>
+    <div><h3>AntiMath</h3><p>Accelerating algorithmic advancement<br>Early research, 2026</p></div>
+    <img src="Media/Origin_V3.png" alt="" width="84" height="73">
+  </div>
+</footer>
+<script src="scrub.js"></script>
+<script src="dots.js"></script>
+<script src="pad.js"></script>
+<script src="future.js"></script>
+<script src="rune.js"></script>
+</body>
+</html>
