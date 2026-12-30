@@ -121,6 +121,9 @@ td+td{color:#fff;font-weight:500}
 .story li.now:before{background:var(--red);rotate:180deg}
 .story p{max-width:56ch;color:var(--soft)}
 .story .now p{color:#fff}
+.story .why p{color:#fff}
+.story .why a{font-weight:600;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:.25em}
+.story .why a:hover{text-decoration-color:#fff}
 
 .story .rune{grid-template-columns:minmax(0,420px) 1fr;align-items:center;padding:8px 0 40px 20px}
 .story .rune:before,.story .rune:after{display:none}
@@ -151,7 +154,7 @@ footer.wrap{padding-bottom:56px}
   .hero img{margin-top:0;padding-top:56px}
   .hero h1{padding:8px 20px 0}
   .nav{background:#000}
-  .nav nav{gap:18px}
+  .nav nav{gap:13px;font-size:.875rem}
   .demo{margin-left:-8px;margin-right:-8px;border-radius:20px}
   .story .rune{grid-template-columns:minmax(0,1fr);padding-left:0;text-align:center}
   .spell{width:min(100%,340px);margin:auto}

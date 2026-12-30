@@ -1,0 +1,61 @@
+/* Blog list and posts. Colors and type come from ../style.css. */
+.blog main{padding-top:clamp(120px,14vw,176px);padding-bottom:96px}
+.blog h1{font-size:clamp(2.5rem,5.6vw,4.5rem);text-wrap:balance}
+
+.posts{list-style:none;margin:clamp(48px,6vw,80px) 0 0;padding:0}
+.posts li[hidden]{display:none}
+.posts li{border-top:1px solid var(--line)}
+.posts a{display:grid;grid-template-columns:220px 1fr;gap:8px 40px;padding:32px 0 40px;text-decoration:none}
+.posts time{color:var(--soft);font-size:.9375rem;line-height:2.2rem}
+.posts h2{font-size:clamp(1.5rem,2.8vw,2.25rem);max-width:none;text-decoration:underline transparent 2px;text-underline-offset:.2em;transition:text-decoration-color .2s}
+.posts a:hover h2{text-decoration-color:var(--red)}
+.posts p{grid-column:2;max-width:56ch;color:var(--soft)}
+.pager{display:flex;flex-wrap:wrap;gap:8px;padding-top:32px;border-top:1px solid var(--line)}
+.pager[hidden]{display:none}
+.pager a{min-width:44px;min-height:44px;padding:10px 16px;border:1px solid var(--edge);border-radius:22px;font-size:.9375rem;font-weight:500;line-height:22px;text-align:center;text-decoration:none}
+.pager a:hover{border-color:#fff}
+.pager [aria-current]{background:#fff;border-color:#fff;color:#000}
+
+.post,.back{max-width:720px;margin:0 auto}
+.credits{margin-top:40px;border:solid var(--line);border-width:1px 0;padding:20px 0}
+.credits dl{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px 32px;margin:0}
+.credits dt,.credits p{font-size:.875rem;line-height:1.5;color:var(--soft)}
+.credits dd{margin:2px 0 0;font-weight:600}
+.credits small{margin-left:4px;padding:2px 8px;border:1px solid var(--red);border-radius:10px;font-size:.75rem;font-weight:600;vertical-align:.12em}
+.credits p{margin-top:14px}
+.credits+p{margin-top:56px}
+.post>p{margin-top:1.3em;line-height:1.7}
+.post>h2{margin-top:88px;margin-bottom:24px;font-size:clamp(1.6rem,3vw,2.25rem);max-width:none}
+.post p a,.back a{text-decoration-color:var(--red);text-underline-offset:.2em}
+.post>.note{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:.9375rem}
+.back{margin-top:40px}
+.pairs{list-style:none;margin:32px 0 0;padding:0}
+.pairs li{display:grid;grid-template-columns:1fr 1fr;gap:2px 32px;padding:11px 0;border-top:1px solid var(--line);font-size:1rem;line-height:1.45}
+.pairs span{color:var(--soft)}
+.pairs b{font-weight:500}
+
+
+@media(max-width:600px){
+  .posts a{grid-template-columns:1fr}
+  .posts p{grid-column:1}
+  .pairs li{grid-template-columns:1fr}
+  .credits dl{grid-template-columns:1fr 1fr}
+}
+
+/* Notes: a small number in the text opens its note right there (refs.js); the full list ends the post. */
+.ref{line-height:0;font-size:.72em;font-weight:600;white-space:nowrap}
+.ref>a{display:inline-block;padding:.7em .4em;margin:-.7em -.2em;color:#ff6b78;text-decoration:none}
+.ref>a:hover{text-decoration:underline}
+.tip{position:absolute;z-index:4;width:min(340px,calc(100vw - 32px));padding:14px 18px;border:1px solid var(--edge);border-radius:14px;background:#17171a;font-size:.9375rem;line-height:1.5;color:var(--ink)}
+.tip a,.refs a{text-decoration-color:var(--red);text-underline-offset:.2em}
+.refs{margin:0;padding-left:1.8em;font-size:.9375rem;color:var(--soft)}
+.refs li{padding:6px 0 6px 6px;overflow-wrap:anywhere}
+.refs li:target{color:#fff}
+.refs a{color:var(--ink)}
+.refs .up{padding:0 6px;text-decoration:none}
+.post>.group{margin-top:64px;font-size:1.375rem;letter-spacing:-.02em;line-height:1.3}
+.post>.group+p{margin-top:12px}
+
+/* What the reader knows, asks and feels after a paragraph. Hidden; open the post with ?reader to see it (refs.js). */
+.reader{margin:10px 0 0;padding:10px 16px;border-left:2px solid var(--red);font-size:.875rem;line-height:1.5;color:var(--soft)}
+.reader b:not(:first-child){margin-left:.8em}
