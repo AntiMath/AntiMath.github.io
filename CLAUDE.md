@@ -9,7 +9,7 @@ This file is a working note, not a page: leave it out when publishing the site.
 - Never invent something that happened to the founder. Say so when a story is made up.
 - Every factual claim gets a numbered note at that spot, with its source, opened by `blog/refs.js`. Open the source and check it says that.
 
-## Writing a post 
+## Writing a post
 A post is a story told to a friend, not a paper or a report. The founder's words (2026-12-31): "this is storytelling, blogging, I don't care about science". Facts and notes support the story; they never lead it.
 The reader is smart, busy, may not be a native English speaker, and knows nothing about the subject or about us. They can leave at any line.
 
